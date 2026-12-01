@@ -1542,6 +1542,84 @@ section {
 
     opacity: 1 !important;
 
+/* Language Proficiency Panel */
+.language-panel {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  padding: 1.25rem 1.5rem;
+  margin: 1.5rem 0;
+  box-shadow: var(--shadow);
+}
+
+.language-panel-header,
+.language-panel-body {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.language-panel-header {
+  margin-bottom: 1rem;
+}
+
+.language-panel-header h3 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.language-panel-header > span,
+.language-overall span,
+.language-scores span {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.language-overall {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.language-overall strong {
+  font-size: 2rem;
+  line-height: 1.1;
+  color: var(--accent);
+}
+
+.language-scores {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.language-scores > div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.language-scores strong {
+  font-size: 1rem;
+}
+
+@media (max-width: 620px) {
+  .language-panel-body {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .language-scores {
+    width: 100%;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .language-panel-header {
+    flex-wrap: wrap;
+  }
+}
+
     transform: none !important;
   }
 
