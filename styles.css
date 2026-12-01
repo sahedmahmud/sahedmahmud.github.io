@@ -1537,12 +1537,16 @@ section {
     width: var(--gap-final) !important;
   }
 
+ 
   .property-result {
     animation: none !important;
-
     opacity: 1 !important;
+    transform: none !important;
+  }
+}
 
 /* Language Proficiency Panel */
+
 .language-panel {
   background: var(--card);
   border: 1px solid var(--border);
@@ -1618,9 +1622,4 @@ section {
   .language-panel-header {
     flex-wrap: wrap;
   }
-}
-
-    transform: none !important;
-  }
-
 }
